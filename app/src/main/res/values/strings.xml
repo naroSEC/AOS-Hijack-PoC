@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Secure Login</string>
+
+    <string name="brand_title">SecureBank</string>
+    <string name="brand_subtitle">Task Hijacking PoC App.</string>
+
+    <string name="login_heading">로그인</string>
+    <string name="login_hint">계정 정보를 입력해 주세요</string>
+
+    <string name="hint_id">아이디</string>
+    <string name="hint_password">비밀번호</string>
+    <string name="forgot_password">비밀번호를 잊으셨나요?</string>
+    <string name="btn_login">로그인</string>
+
+    <string name="login_processing">로그인 중입니다…</string>
+    <string name="secure_notice">🔒 SSL 256비트 암호화로 보호되는 연결입니다</string>
+    <string name="btn_overlay_permission">오버레이 권한 설정</string>
+    <string name="btn_accessibility_settings">접근성 서비스 설정</string>
+    <string name="overlay_permission_dialog_title">오버레이 권한 필요</string>
+    <string name="overlay_permission_dialog_message">오버레이 취약점 점검을 실행하려면 &quot;다른 앱 위에 표시&quot; 권한이 필요합니다. 시스템 설정에서 이 앱의 권한을 허용해 주세요.</string>
+    <string name="open_settings">설정 열기</string>
+    <string name="overlay_permission_granted">오버레이 권한이 허용되었습니다.</string>
+    <string name="overlay_permission_not_granted">오버레이 권한이 아직 허용되지 않았습니다.</string>
+    <string name="accessibility_service_label">Overlay PoC 감지 서비스</string>
+    <string name="accessibility_service_description">점검 대상 앱의 창 전환을 감지하여 보안 점검용 오버레이를 표시합니다.</string>
+    <string name="overlay_title">OVERLAY PoC</string>
+    <string name="overlay_message">이 화면이 보이면 대상 앱이 오버레이 공격에 취야한 상태입니다.</string>
+</resources>

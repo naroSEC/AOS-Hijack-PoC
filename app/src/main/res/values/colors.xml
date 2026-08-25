@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="white_70">#B3FFFFFF</color>
+
+    <!-- 신뢰감을 주는 딥 블루 계열 브랜드 색상 -->
+    <color name="brand_primary">#1B3A8B</color>
+    <color name="brand_dark">#0E2358</color>
+    <color name="brand_accent">#2F6BFF</color>
+
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#8A8A8A</color>
+</resources>

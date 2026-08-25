@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 상단은 어두운 브랜드 컬러, 하단은 기본 브랜드 컬러로 이어지는 세로 그라데이션 배경 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:angle="270"
+        android:startColor="@color/brand_dark"
+        android:endColor="@color/brand_primary" />
+</shape>
