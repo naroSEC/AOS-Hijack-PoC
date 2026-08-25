@@ -1,8 +1,6 @@
 # AOS Hijack PoC
 
-안드로이드 앱 보안 점검에서 Task Hijacking과 Overlay 방어 적용 여부를 확인하기 위한 PoC입니다.
-
-허가받은 테스트 단말과 점검 대상에서만 사용하세요.
+안드로이드 앱의 Task Hijacking과 Overlay Hijacking 방어 적용 여부를 확인하기 위한 PoC입니다.
 
 ## 빌드 환경
 
@@ -30,7 +28,7 @@ Task Hijacking을 활성화하면 대상 패키지명은 필수입니다. `--tas
 python build.py com.target.app --overlay false
 ```
 
-### Overlay만 사용
+### Overlay Hijacking만 사용
 
 Task Hijacking을 끄면 위치 인자를 입력하지 않아도 됩니다. `--overlay-target`에는 실행 여부를 감지할 대상 앱의 패키지명을 지정합니다.
 
