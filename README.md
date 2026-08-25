@@ -39,7 +39,7 @@ python build.py --task-hijacking false --overlay true --overlay-target com.targe
 빌드한 APK를 설치한 뒤 다음 두 설정을 직접 허용해야 합니다.
 
 1. PoC 앱을 실행하고 `다른 앱 위에 표시` 권한 허용
-2. Android 접근성 설정에서 `Overlay PoC 감지 서비스` 활성화
+2. PoC 앱에서 접근성 서비스 설정 클릭 후 `Overlay PoC 감지 서비스` 활성화
 
 설정이 끝난 상태에서 `--overlay-target`으로 지정한 앱을 실행하면 화면 중앙에 점검용 Overlay가 표시됩니다. 대상 앱에서 `HIDE_OVERLAY_WINDOWS` 권한과 `setHideOverlayWindows(true)`가 적용되어 있다면 Overlay가 보이지 않아야 합니다.
 
